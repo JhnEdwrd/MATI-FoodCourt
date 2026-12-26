@@ -52,14 +52,6 @@ const stalls = [
         menu: "TENANT MENU/K-EGG_2026-09-10.jpg"
     },
     {
-       <!-- 
-        name: "MASTER SIOMAI",
-        tagline: "The #1 Siomai Brand in the Philippines",
-        logo: "TENANT LOGO/MASTER SIOMAI.png",
-        menu: "TENANT MENU/MASTER SIOMAI_2026-09-11.jpg"
-       -->
-    },
-    {
         name: "Plato Wraps",
         tagline: "Fresh & Flavorful Wraps",
         logo: "TENANT LOGO/plato.jpg",
