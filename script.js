@@ -70,7 +70,7 @@ const stalls = [
         menu: "TENANT MENU/REKADOS MENU.png"
     },
     {
-        name: "SEOUL SAMGYUP",
+        name: "SEOUL SAMGYEOP",
         tagline: "Korean Samgyupsal Favorites",
         logo: "TENANT LOGO/SEOUL SAMGYUP.png",
         menu: "TENANT MENU/SEOUL SAMGYEOP_2026-09-10.jpg"
